@@ -1,0 +1,63 @@
+/* index.css - Global styles with Tailwind CSS and Design System */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System: Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Rubik:wght@300;400;500;600;700&display=swap');
+
+/* Design System: Root variables */
+:root {
+  --color-primary: #059669;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #10B981;
+  --color-accent: #D97706;
+  --color-background: #ECFDF5;
+  --color-foreground: #0F172A;
+  --color-muted: #F0F8F6;
+  --color-border: #E1F2ED;
+  --color-destructive: #DC2626;
+  --color-ring: #059669;
+}
+
+/* Base element styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

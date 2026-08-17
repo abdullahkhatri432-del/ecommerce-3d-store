@@ -1,0 +1,22 @@
+/* App.css */
+.container {
+  text-align: center;
+  padding: 50px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f8ff;
+  min-height: 100vh;
+}
+
+input {
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  margin-top: 20px;
+}
+
+.sub {
+  color: #666;
+  font-size: 14px;
+  margin-top: 10px;
+}

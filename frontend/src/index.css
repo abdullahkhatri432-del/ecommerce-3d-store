@@ -1,0 +1,58 @@
+/* src/index.css - Global styles with Tailwind CSS and Design System */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System: Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;500;600;700&family=Rubik:wght@300;400;500;600;700&display=swap');
+
+/* Design System: Root variables */
+:root {
+  --color-primary: #059669;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #10B981;
+  --color-accent: #D97706;
+  --color-background: #ECFDF5;
+  --color-foreground: #0F172A;
+  --color-muted: #F0F8F6;
+  --color-border: #E1F2ED;
+  --color-destructive: #DC2626;
+  --color-ring: #059669;
+  
+  /* Spacing variables */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  
+  /* Shadow depths */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+  --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+  --shadow-xl: 0 20px 25px rgba(0,0,0,0.15);
+}
+
+/* Dark mode (if needed) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #0F172A;
+    --color-foreground: #F8FAFC;
+    --color-muted: #334155;
+    --color-border: #1E293B;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
